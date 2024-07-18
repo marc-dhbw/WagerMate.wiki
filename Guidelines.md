@@ -22,6 +22,7 @@
 * Interfaces start with a capital I following the Interfacename, with the first letter capital as well (e. g. IName)
 * Classes start with a capital C following the Classname, with the first letter capital as well (e. g. CName)
 * Methods start with a capital Letter
+* Variables start with a lower case Letter
 * Braces Layout: "At next line (BSD style)"
 
 ***
