@@ -2,7 +2,7 @@
 * Before you commit, go to Code --> Reformat and Cleanup --> Run (automatically adjusts braces layout, indentation)
 * Only commit if the code is working (if you have to commit, while it is not working, for whatever reason start it with **WIP:**)
 * Written in English
-* First letter of the commit message is capital
+* First letter of the commit message is capitalized
 * Starts with verbs like **Add**, **Replace**, **Edit**, **Change**, ...
 * **Do not commit onto the main branch**
 * **Do not force push any changes if you do not know what you are doing!**
