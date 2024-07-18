@@ -14,6 +14,7 @@
 * Every User Story gets a new Branch
 * The Branch Name has to include the feature you are adding
 * When the User Story is completed, create a merge request to the main branch and assign someone
+* Example branch: feature-XYZ, refactor-XYZ
 
 ***
 
