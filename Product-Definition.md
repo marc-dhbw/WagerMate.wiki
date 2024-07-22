@@ -22,4 +22,4 @@ The bet is over
 * split win corresponding to money bet (for questions ask tobi)
 * support other stuff than money to bet on
 * time limited bets
-
+* Public bets (they are for everyone; every user can join a public bet; the bet can be upvoted or liked)
