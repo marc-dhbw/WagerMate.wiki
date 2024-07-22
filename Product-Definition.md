@@ -1,10 +1,23 @@
-# What functions should provide?
-## Bet
-* Amount
+# What functions should be provided?
+* The product is called WagerMate    
+* The application is accessible via browser.  
+* The user is able to login. 
+* The user is able to create their own bets with other users.    
+* The user should have an overview of their bets
+* The user and the bet informations are persisted
+
+## initial bet definition
+* Amount (money)
 * Description
 * Bets with 1:1 relation
 * A bet should have 2 outcomes at most (win, lose)
 
 
 # Feature ideas:
-* multi bet 1:n or m:n
+* More outcomes of a bet
+* bets to more people m:n relational bets
+* bets on bets (limited to some kind)
+* user profile
+* split win corresponding to money bet (for questions ask tobi)
+* support other stuff than money to bet on
+
