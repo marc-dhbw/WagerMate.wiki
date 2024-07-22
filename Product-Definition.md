@@ -5,7 +5,8 @@
 * The user is able to create their own bets with other users.    
 * The user should have an overview of their bets
 * The user and the bet informations are persisted
-
+### How is the bet defined as over?
+The bet is over
 ## initial bet definition
 * Amount (money)
 * Description
@@ -20,4 +21,5 @@
 * user profile
 * split win corresponding to money bet (for questions ask tobi)
 * support other stuff than money to bet on
+* time limited bets
 
