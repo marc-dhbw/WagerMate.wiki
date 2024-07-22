@@ -4,7 +4,10 @@
 * The user is able to login. 
 * The user is able to create their own bets with other users.    
 * The user should have an overview of their bets
+* Dashboard which provides an overview of all entered bets, new bets can also be created here
 * The user and the bet informations are persisted
+
+
 ### How is the bet defined as over?
 The bet is over
 ## initial bet definition
