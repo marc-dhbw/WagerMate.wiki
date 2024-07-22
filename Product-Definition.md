@@ -12,6 +12,7 @@ The bet is over
 * Description
 * Bets with 1:1 relation
 * A bet should have 2 outcomes at most (win, lose)
+* public / anonym / private
 
 
 # Feature ideas:
