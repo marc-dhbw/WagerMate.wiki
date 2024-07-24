@@ -23,7 +23,7 @@
 * Interfaces begin with a capital _I_ following the interface name, and the first letter is also capitalized(e.g., _IName_)
 * Classes begin with a capital _C_ following the class name, and the first letter is also capitalized (e.g., _CName_)
 * Methods begin with a capital letter
-* Variables start with a lower case letter and are written in pascalcase (e.g., VariableName)
+* Variables start with a upper case letter and are written in pascalcase (e.g., VariableName)
 * Functions start with a lower case letter and are written in pascalcase (e.g., FunctionName())
 * Braces Layout: “At next line (BSD style)”
 
