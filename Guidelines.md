@@ -1,4 +1,4 @@
-# Git commit:
+# Git commit
 * Before you commit, go to Code --> Reformat and Cleanup --> Run (automatically adjusts braces layout, indentation)
 * Only commit if the code is working (if you have to commit, while it is not working, for whatever reason start it with **WIP:**)
 * Written in English
