@@ -18,6 +18,13 @@
 
 ***
 
+# Git Pull Requests
+* Written in English
+* Small Overview
+* Name of the Request contains Story / Task Number (e.g. Example Request | # TaskNumber)
+
+***
+
 # Code Guidelines
 * Interface-, Class-, Method-, and Variable Names are English
 * Interfaces begin with a capital _I_ following the interface name, and the first letter is also capitalized(e.g., _IName_)
