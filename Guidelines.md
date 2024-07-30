@@ -21,7 +21,7 @@
 # Git Pull Requests
 * Written in English
 * Small Overview
-* Name of the Request contains Story / Task Number (e.g. Example Request | # TaskNumber)
+* Name of the Request contains Story / Task Number (e.g. Example Request | Task #TaskNumber)
 
 ***
 
