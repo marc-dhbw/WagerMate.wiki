@@ -1,4 +1,3 @@
-#  Menu
 # [Product Definition][productdefinition]  
 # [Architecture][architecture]  
 # [Guidelines][guidelines]  
