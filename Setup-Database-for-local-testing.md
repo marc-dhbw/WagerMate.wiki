@@ -69,6 +69,7 @@ CREATE TABLE "userwagers" (
 
 (The code in the dbinit.sql script: https://github.com/marc-dhbw/WagerMate/blob/main/WagerMate/dbinit.sql)  
 
+# C#
 Now you can open the Solution and go into the Wagermate Project folder, where you create a new textfile, named ".env"  
 In this file you paste this command:  
 `CON_STR=Host=localhost;Port=5432;Database=Database;UserId=Username;Password=Password`  
