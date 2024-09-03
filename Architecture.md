@@ -1,5 +1,5 @@
 # Techstack
-* C# Blazor Web app
+* C# Blazor Web Server
 * Github creates a Dockerimage (Github Actions)
 * Render (Hostingservice) pulls the docker image
 * Database(Postgresql) hosted by Render
